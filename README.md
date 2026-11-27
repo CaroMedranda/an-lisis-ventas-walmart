@@ -133,23 +133,33 @@ También se identificaron 27 registros con valores negativos en la columna de ve
 
 El análisis demuestra cómo la organización de datos y la construcción de indicadores permiten transformar información comercial en hallazgos útiles para orientar decisiones de negocio.
 
-## 9. Estructura del repositorio
+## 9. Cómo reproducir el análisis
+
+Para consultar y comprender el desarrollo del proyecto:
+
+1. Revisar la descripción de los conjuntos de datos utilizados: `raw_ventas`, `raw_departamento` y `raw_tiendas`.
+2. Consultar las etapas de limpieza, transformación e integración de la información descritas en este README.
+3. Revisar los indicadores calculados: ventas por metro cuadrado y participación de cada departamento.
+4. Explorar las tablas dinámicas y las visualizaciones disponibles en la carpeta `imágenes`.
+5. Consultar los principales hallazgos y recomendaciones para identificar las oportunidades de mejora comercial.
+
+**Nota:** Este repositorio contiene la documentación y las visualizaciones del análisis. Los archivos originales de trabajo en Google Sheets y Excel no están incluidos.
+
+## 10. Estructura del repositorio
 
 ```text
 analisis-ventas-walmart/
 │
-├── imagenes/
-│   ├── participación_departamento.png
+├── imágenes/
+│   ├── participacion_departamento.png
 │   ├── pivot_participacion_departamento.png
 │   ├── pivot_rendimiento_m2.png
 │   └── ventas_departamento.png
 │
-├── datos/
-│
 └── README.md
 ```
 
-## 10. Aprendizajes
+## 11. Aprendizajes
 
 Este proyecto permitió fortalecer habilidades en limpieza y transformación de datos, integración de tablas, uso de funciones de búsqueda, construcción de tablas dinámicas, cálculo de KPIs y visualización de información.
 
