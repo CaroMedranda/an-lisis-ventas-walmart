@@ -76,7 +76,7 @@ Las siguientes visualizaciones permiten comparar la participación de los depart
 
 ### 6.1. Participación de los departamentos
 
-![Participación por departamento](imágenes/participacion_departamento.png)
+![Participación por departamento](Imagenes/participacion_departamento.png)
 
 ### 6.2. Tabla dinámica de participación
 
